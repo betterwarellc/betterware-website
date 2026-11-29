@@ -1,315 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BetterWare LLC</title>
-
-<style>
-body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background: #f7f7f7;
-    color: #333;
-}
-
-/* Navigation Bar */
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: #ffffff;
-    padding: 15px 30px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-}
-
-.nav-left {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-}
-
-.logo {
-    height: 85px;
-    width: auto;
-}
-
-.nav-left h1 {
-    margin: 0;
-    font-size: 24px;
-    font-weight: bold;
-    color: #333;
-}
-
-.nav-links {
-    list-style: none;
-    display: flex;
-    gap: 30px;
-    margin: 0;
-    padding: 0;
-}
-
-.nav-links a {
-    text-decoration: none;
-    color: #444;
-    font-size: 16px;
-    font-weight: 600;
-    transition: color 0.2s ease;
-}
-
-.nav-links a:hover {
-    color: #4a90e2;
-}
-
-/* Hero Section */
-.hero {
-    text-align: center;
-    padding: 80px 20px;
-    background: linear-gradient(to bottom right, #4a90e2, #50c9ce);
-    color: white;
-}
-
-.hero h2 {
-    font-size: 36px;
-    margin-bottom: 10px;
-}
-
-.hero p {
-    font-size: 18px;
-    max-width: 700px;
-    margin: 0 auto;
-}
-
-/* Content Section */
-.info-section {
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 0 20px;
-}
-
-.card {
-    background: white;
-    padding: 25px;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-    margin-bottom: 30px;
-}
-
-.card h2 {
-    color: #1a73e8;
-    margin-top: 0;
-}
-
-/* Screenshot Gallery */
-.app-gallery {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 25px;
-    justify-content: center;
-    margin-top: 20px;
-}
-
-.app-gallery img {
-    max-width: 260px;
-    border-radius: 18px;
-    box-shadow: 0 6px 18px rgba(0,0,0,.15);
-    transition: transform 0.2s ease;
-}
-
-.app-gallery img:hover {
-    transform: scale(1.03);
-}
-
-/* Footer */
-footer {
-    text-align: center;
-    padding: 25px;
-    margin-top: 40px;
-    background: #ffffff;
-    box-shadow: 0 -2px 6px rgba(0,0,0,0.05);
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet BetterWare LLC and explore Glucose Tracker AI and Trophy Call.">
+  <title>Practical apps for everyday life and time outdoors | BetterWare LLC</title>
+  <link rel="stylesheet" href="betterware.css">
 </head>
-
 <body>
-
-<nav>
-    <div class="nav-left">
-    <img src="logo.png" alt="BetterWare LLC Logo" class="logo">
-</div>
-
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="#glucose-tracker">Glucose Tracker AI</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="support.html">Support</a></li>
-    </ul>
-</nav>
-
-<div class="hero">
-    <h2>Understanding Glucose Beyond the Numbers</h2>
-
-<p>
-Glucose Tracker AI helps people discover how meals, lifestyle choices,
-and daily habits influence glucose patterns through analytics,
-intelligent insights, and personalized health tracking.
-</p>
-
-</div>
-
-<section class="info-section">
-
-    <div class="card">
-        <h2>Mission</h2>
-        <p>
-            BetterWare LLC exists to design simple, reliable software that helps people make better decisions every day.
-            We focus on practical, user-centered tools that transform complex information into clear, actionable insights.
-        </p>
-    </div>
-
-    <div class="card">
-        <h2>Vision</h2>
-        <p>
-            Our vision is to build a suite of intelligent, privacy-respecting applications that quietly improve everyday life,
-            allowing technology to feel like a trusted partner rather than a burden.
-        </p>
-    </div>
-<div class="card">
-
-    <h2>Why Glucose Tracker AI?</h2>
-
-    <p>
-        Many traditional glucose applications focus on displaying numbers.
-        Glucose Tracker AI goes further by helping users understand why
-        glucose changes occur.
-    </p>
-
-    <p>
-        By connecting glucose readings, meal activity, nutrition data,
-        and behavioral patterns, users gain a clearer picture of how
-        everyday decisions affect long‑term health.
-    </p>
-
-</div>
-    <div class="card" id="glucose-tracker">
-        <h2>Glucose Tracker AI</h2>
-
-        <p>
-            Glucose Tracker AI is an intelligent health application designed to help users understand the relationship between glucose levels, meals, daily habits, and long-term trends.
-        </p>
-
-        <p>
-            By combining glucose monitoring, meal tracking, analytics, and artificial intelligence, Glucose Tracker AI transforms health data into meaningful insights that support better daily decision-making.
-        </p>
-
-        <p>
-            Whether using a continuous glucose monitor, Apple Health integration, or manually entering readings, users gain a clearer understanding of how lifestyle choices affect glucose control.
-        </p>
-    </div>
-
-    <div class="card">
-        <h2>Key Features</h2>
-
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" aria-label="BetterWare home">
+        <img src="logo.png" alt="" width="38" height="38" onerror="this.hidden = true">
+        <span>BetterWare</span>
+      </a>
+      <nav aria-label="Main navigation">
         <ul>
-            <li>Real-time glucose monitoring</li>
-            <li>Manual glucose entry and editing</li>
-            <li>Sensor integration support</li>
-            <li>Time in Range (TIR) analytics</li>
-            <li>Glucose trend analysis</li>
-            <li>A1C estimation and monitoring</li>
-            <li>Meal logging and nutrition tracking</li>
-            <li>Meal photo support</li>
-            <li>AI-assisted meal estimation</li>
-            <li>Personalized health insights</li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="development.html">In Development</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="contact.html">Contact</a></li>
         </ul>
+      </nav>
     </div>
+  </header>
+  <main id="main">
 
-    <div class="card">
-        <h2>Built for Understanding</h2>
+    <section class="home-hero">
+      <div class="wrap hero-inner">
+        <h1>Practical apps for everyday life and time outdoors</h1>
+        <p>BetterWare LLC builds apps that make useful information easier to understand and act on.</p>
+        <div class="actions">
+          <a class="button" href="#products">Explore our apps</a>
+          <a class="text-link" href="about.html">About BetterWare <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+    <section id="products" class="wrap section" aria-labelledby="products-title">
+      <h2 id="products-title">Our apps</h2>
+      <div class="product-grid">
+        <article class="product-card glucose">
+          <div class="product-copy">
+            <p class="eyebrow">Glucose &amp; meal tracking</p>
+            <h3>Glucose Tracker AI</h3>
+            <p>See how your glucose readings change throughout the day and around meals. Explore trends and read plain-language explanations of patterns in your data.</p>
+            <a class="button" href="glucose-tracker-ai.html">Explore Glucose Tracker AI <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="product-card trophy">
+          <div class="product-copy">
+            <p class="eyebrow">Hunting maps &amp; GPS</p>
+            <h3>Trophy Call</h3>
+            <p>Mark stands and sightings, record your route, and get guidance back to a saved vehicle or campsite. Download maps before heading into areas with limited cell service.</p>
+            <a class="button" href="trophy-call.html">Explore Trophy Call <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section development-callout">
+      <div>
+        <h2>In development</h2>
+        <p>See what we’ve tested, what we’re working on, and what we’re considering for each app.</p>
+      </div>
+      <a class="text-link" href="development.html">See development updates <span aria-hidden="true">→</span></a>
+    </section>
 
-        <p>
-            Glucose Tracker AI was created to help people move beyond simply viewing glucose numbers.
-        </p>
-
-        <p>
-            The goal is to help users understand why glucose changes occur and identify opportunities to improve daily health outcomes.
-        </p>
-
-        <p>
-            Glucose Tracker AI performs clinically aligned analytics directly on user data and uses artificial intelligence to explain results in clear, easy-to-understand language.
-        </p>
-
-        <p>
-            Better information leads to better decisions.
-        </p>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <small>© 2026 BetterWare LLC</small>
+      <a href="support.html">Product support</a>
+      <a href="contact.html">Contact BetterWare</a>
     </div>
-
-</section>
-
-<section class="info-section">
-
-    <div class="card">
-
-        <h2>Application Preview</h2>
-
-        <p>
-            Explore Glucose Tracker AI through the screenshots below. The application combines glucose monitoring,
-            meal tracking, nutrition awareness, analytics, and future AI-powered insights into one easy-to-use experience.
-        </p>
-
-        <div class="app-gallery">
-
-    <div>
-        <img src="Dashboard.png" alt="Dashboard">
-        <p><strong>Dashboard</strong><br>
-        View key glucose metrics, averages, and daily summaries.</p>
-    </div>
-
-    <div>
-        <img src="add-edit-glucose-screen.png" alt="Add Reading">
-        <p><strong>Reading Management</strong><br>
-        Record, edit, and manage glucose readings manually.</p>
-    </div>
-
-    <div>
-        <img src="log-meal-screen.png" alt="Meal Logging">
-        <p><strong>Meal Tracking</strong><br>
-        Log meals, nutrition, and food choices throughout the day.</p>
-    </div>
-
-    <div>
-        <img src="meal-glucose-impact-screen.png" alt="Meal Impact">
-        <p><strong>Meals & Glucose Impact</strong><br>
-        Discover how foods may influence glucose behavior over time.</p>
-    </div>
-
-</div>
-
-        
-</section>
-<div class="card">
-
-    <h2>Development Roadmap</h2>
-
-    <ul>
-        <li>✅ Glucose Tracking</li>
-        <li>✅ Meal Logging</li>
-        <li>✅ Nutrition Tracking</li>
-        <li>✅ Time in Range Analytics</li>
-        <li>🚧 Advanced Trend Detection</li>
-        <li>🚧 Weekly Pattern Insights</li>
-        <li>🚧 Food Response Analysis</li>
-        <li>🚧 AI Health Assistant</li>
-    </ul>
-
-</div>
-<footer>
-    © 2026 BetterWare LLC. All Rights Reserved.
-</footer>
-
+  </footer>
 </body>
 </html>
