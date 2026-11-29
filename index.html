@@ -105,7 +105,24 @@
     color: #1a73e8;
     margin-bottom: 10px;
   }
+.app-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 20px;
+}
 
+.app-gallery img {
+    max-width: 260px;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.15);
+    transition: transform 0.2s ease;
+}
+
+.app-gallery img:hover {
+    transform: scale(1.03);
+}
   /* Footer */
   footer {
     text-align: center;
@@ -211,7 +228,32 @@
 </div>
 
 </section>
+<div class="card">
 
+    <h2>Application Preview</h2>
+
+    <p>
+        Explore Glucose Tracker AI through the screenshots below. The application combines glucose monitoring,
+        nutrition tracking, analytics, and intelligent insights into a single easy-to-use experience.
+    </p>
+
+    <div class="app-gallery">
+
+        <img src="Dashboard.png"
+             alt="Dashboard">
+
+        <img src="add-edit-glucose-screen.png"
+             alt="Add and Edit Glucose Readings">
+
+        <img src="log-meal-screen.png"
+             alt="Meal Logging">
+
+        <img src="meal-glucose-impact-screen.png"
+             alt="Meals and Glucose Impact">
+
+    </div>
+
+</div>
 <footer>
   © 2026 BetterWare LLC — All Rights Reserved
 </footer>
